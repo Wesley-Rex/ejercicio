@@ -12,4 +12,8 @@ double suma;
     bryan.despedirse();
     jp.saludar();
     jp.despedirse();
+
+    TarjetaDeCredito tc = new TarjetaDeCredito();
+    tc.consultarSaldo();
+    tc.pagar();
 }
